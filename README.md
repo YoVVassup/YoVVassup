@@ -1,11 +1,22 @@
 <div align="center">
 
-<!-- Animated EVA Terminal Header -->
-<img src="https://demolab.com" alt="EVA Terminal Header" />
+```text
+╔══════════════════════════════════════════════════════════════════════════════╗
+║   ██╗   ██╗ ██████╗ ██╗   ██╗██╗   ██╗ █████╗ ███████╗███████╗██╗   ██╗██████╗  ║
+║   ╚██╗ ██╔╝██╔═══██╗██║   ██║██║   ██║██╔══██╗██╔════╝██╔════╝██║   ██║██╔══██╗ ║
+║    ╚████╔╝ ██║   ██║██║   ██║██║   ██║███████║███████╗███████╗██║   ██║██████╔╝ ║
+║     ╚██╔╝  ██║   ██║╚██╗ ██╔╝╚██╗ ██╔╝██╔══██║╚════██║╚════██║██║   ██║██╔═══╝  ║
+║      ██║   ╚██████╔╝ ╚████╔╝  ╚████╔╝ ██║  ██║███████║███████║╚██████╔╝██║      ║
+║      ╚═╝    ╚═════╝   ╚═══╝    ╚═══╝  ╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝ ╚═╝      ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  [ EVA ONLINE ]  C&C: RED ALERT 2 • YURI'S REVENGE • MENTAL OMEGA TOOLING    ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+```
 
-[![ModDB](https://shields.io)](https://moddb.com)
-[![Focus](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](https://github.com)
+**Reverse Engineer • Engine Modder • Pipeline Architect**
+*Building clean-room DLLs, Syringe/Ares/Phobos runtime plugins, static analyzers & asset pipelines for classic RTS engines.*
+
+**[GitHub Profile](https://github.com)** · **14 Public Repositories** · **Win32 / x86 / x64**
 
 </div>
 
@@ -13,7 +24,7 @@
 
 ### ⚡ Ecosystem Architecture
 
-How all **14 tools** connect across the *Red Alert 2 / Yuri's Revenge / Mental Omega* asset pipeline and runtime engine:
+How all **14 projects** connect across the *Red Alert 2 / Yuri's Revenge / Mental Omega* asset pipeline and runtime engine:
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────────────┐
@@ -44,22 +55,34 @@ How all **14 tools** connect across the *Red Alert 2 / Yuri's Revenge / Mental O
 
 ### 🔥 Flagship Projects
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎬 OpenBinkw32</h4>
+      <p>Clean-room, bit-exact reimplementation of RAD Game Tools' <code>binkw32.dll</code> (v1.0q) with zero third-party dependencies.</p>
+      <code>C11</code> · <code>MASM</code> · <code>Win32 x86</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔍 INI2MAP-Tester</h4>
+      <p>Static map & INI rules validator for RA2, YR, Mental Omega, Ares & Phobos — <b>150+ checks</b> with standalone JSON/HTML reports.</p>
+      <code>Tcl 8.6</code> · <code>C</code> · <code>1,286 Unit Tests</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔭 RA2YR-Zooming (ViewCtrl)</h4>
+      <p>Render-level viewport zoom plugin (<code>1.0x–4.0x</code>) keeping sidebar & cursor unscaled with cursor-anchored camera & click remapping.</p>
+      <code>C++</code> · <code>Syringe</code> · <code>100% Line Coverage</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📦 MOVision_Builder</h4>
+      <p>Automated CLI build pipeline for <b>Mental Omega Vision (Clean Edition)</b> — 230+ missions, solo co-op, RU localization & DXVK/CnC-DDraw.</p>
+      <code>Batch</code> · <code>CLI</code> · <code>ModDB Release</code>
+    </td>
+  </tr>
+</table>
 
-<a href="https://github.com">
-  <img src="https://vercel.app" alt="OpenBinkw32" />
-</a>
-<a href="https://github.com">
-  <img src="https://vercel.app" alt="INI2MAP-Tester" />
-</a>
-<a href="https://github.com">
-  <img src="https://vercel.app" alt="RA2YR-Zooming" />
-</a>
-<a href="https://github.com">
-  <img src="https://vercel.app" alt="MOVision_Builder" />
-</a>
-
-</div>
+> 💡 **Tip:** Pin these 4–6 repositories via **Customize your pins** on your GitHub profile page so visitors can jump to them in one click.
 
 ---
 
@@ -69,9 +92,9 @@ How all **14 tools** connect across the *Red Alert 2 / Yuri's Revenge / Mental O
 <summary><b>🎬 Engine, Rendering & Video (3)</b></summary>
 <br>
 
-- **[OpenBinkw32](https://github.com)** `C11` `MASM` — Clean-room, bit-exact reimplementation of RAD Game Tools' `binkw32.dll` (v1.0q) with zero external dependencies.
-- **[Proxy_Bink32w](https://github.com)** `C++17` `Win32` — Drop-in `binkw32.dll` proxy supporting 67 Bink versions, WAV/OGG audio track replacement (`.mix` parsing), and aspect-ratio scaling.
-- **[RA2YR-Zooming](https://github.com)** `C++` `Syringe` `YRpp` — **ViewCtrl**: render-level viewport zoom plugin (`1.0x–4.0x`) keeping sidebar & cursor unscaled with accurate click/selection remapping.
+- **`OpenBinkw32`** — Clean-room, bit-exact reimplementation of RAD Game Tools' `binkw32.dll` (v1.0q) with zero external dependencies. `[C11 · MASM]`
+- **`Proxy_Bink32w`** — Drop-in `binkw32.dll` proxy supporting 67 Bink versions, WAV/OGG audio track replacement (`.mix` parsing), and aspect-ratio scaling. `[C++17 · Win32]`
+- **`RA2YR-Zooming`** — **ViewCtrl**: render-level viewport zoom plugin (`1.0x–4.0x`) keeping sidebar & cursor unscaled with accurate click/selection remapping. `[C++ · Syringe · YRpp]`
 
 </details>
 
@@ -79,9 +102,9 @@ How all **14 tools** connect across the *Red Alert 2 / Yuri's Revenge / Mental O
 <summary><b>🎮 Gameplay & QoL Plugins (3)</b></summary>
 <br>
 
-- **[MO_ExperienceEnhancements](https://github.com)** `C++` `Syringe` `Ares` — Enhanced fork of *MOExperience* for Mental Omega 3.3.6: full-map zoom, pause command queuing, smart middle-click formations, detachable superweapon sidebar & bugfixes.
-- **[MORandomizer](https://github.com)** `C++` `Syringe` `YRpp` — Runtime weapon shuffler across same-class, cross-class, and local selection modes with crash-safe blacklists, instant restore, and INI hot-reload.
-- **[MixLoader](https://github.com)** `C++20` `Syringe` `YRpp` — Lightweight DLL plugin mounting custom `.mix` archives with top priority before stock files via `MixLoader.ini`.
+- **`MO_ExperienceEnhancements`** — Enhanced fork of *MOExperience* for Mental Omega 3.3.6: full-map zoom, pause command queuing, smart middle-click formations, detachable superweapon sidebar & engine bugfixes. `[C++ · Syringe · Ares]`
+- **`MORandomizer`** — Runtime weapon shuffler across same-class, cross-class, and local selection modes with crash-safe blacklists, instant restore, and INI hot-reload. `[C++ · Syringe · YRpp]`
+- **`MixLoader`** — Lightweight DLL plugin mounting custom `.mix` archives with top priority before stock files via `MixLoader.ini`. `[C++20 · Syringe · YRpp]`
 
 </details>
 
@@ -89,9 +112,9 @@ How all **14 tools** connect across the *Red Alert 2 / Yuri's Revenge / Mental O
 <summary><b>🔍 Validation, Debugging & Map Tools (3)</b></summary>
 <br>
 
-- **[INI2MAP-Tester](https://github.com)** `Tcl 8.6` `C` — Static map & INI rules validator for RA2, YR, Mental Omega, Ares & Phobos: 150+ structural, AI, trigger & sound checks with standalone JSON/HTML reports.
-- **[ObjectInfo](https://github.com)** `C++20` `Syringe` `YRpp` — Modernized debug overlay & interactive Trigger / AI Trigger debugger with live memory inspection and custom INI presets.
-- **[ares-foundation-generator-plus](https://github.com)** `Python` `Pygame` `Nuitka` — Desktop GUI editor for custom building foundations (`INI`/`PNG`) featuring orthogonal/isometric views, template overlays, auto-outline & symmetry tools.
+- **`INI2MAP-Tester`** — Static map & INI rules validator for RA2, YR, Mental Omega, Ares & Phobos: 150+ structural, AI, trigger & sound checks with standalone JSON/HTML reports. `[Tcl 8.6 · C]`
+- **`ObjectInfo`** — Modernized debug overlay & interactive Trigger / AI Trigger debugger with live memory inspection and custom INI presets. `[C++20 · Syringe · YRpp]`
+- **`ares-foundation-generator-plus`** — Desktop GUI editor for custom building foundations (`INI`/`PNG`) featuring orthogonal/isometric views, template overlays, auto-outline & symmetry tools. `[Python · Pygame · Nuitka]`
 
 </details>
 
@@ -99,9 +122,9 @@ How all **14 tools** connect across the *Red Alert 2 / Yuri's Revenge / Mental O
 <summary><b>🎵 Audio, Localization & Asset Pipelines (3)</b></summary>
 <br>
 
-- **[Ra2CsfFile](https://github.com)** `C#` `.NET` — **CsfStudio**: extended CLI & library for `.csf` string tables with 8-format bidirectional conversion (`INI/JSON/YAML/XLSX/CSV/TXT`), diff/merge, `.map` label checks & codepage fixes.
-- **[BagFileTool_Legacy](https://github.com)** `C#` `.NET` — Enhanced CLI tool for packing, modifying & extracting Westwood `.bag`/`.idx` audio banks (PCM & IMA ADPCM) with batch folder support and auto-indexed `audioXX` generation.
-- **[Converted_BIK](https://github.com)** `Batch` `FFmpeg` `RAD Tools` — Automated MP4-to-BIK (v1.0) conversion pipeline (`600p–1080p`), multi-language WAV audio mixer, and validated `.mix` archive packager.
+- **`Ra2CsfFile`** — **CsfStudio**: extended CLI & library for `.csf` string tables with 8-format bidirectional conversion (`INI/JSON/YAML/XLSX/CSV/TXT`), diff/merge, `.map` label checks & codepage fixes. `[C# · .NET]`
+- **`BagFileTool_Legacy`** — Enhanced CLI tool for packing, modifying & extracting Westwood `.bag`/`.idx` audio banks (PCM & IMA ADPCM) with batch folder support and auto-indexed `audioXX` generation. `[C# · .NET]`
+- **`Converted_BIK`** — Automated MP4-to-BIK (v1.0) conversion pipeline (`600p–1080p`), multi-language WAV audio mixer, and validated `.mix` archive packager. `[Batch · FFmpeg · RAD Tools]`
 
 </details>
 
@@ -109,28 +132,17 @@ How all **14 tools** connect across the *Red Alert 2 / Yuri's Revenge / Mental O
 <summary><b>📦 Modpacks & Launchers (2)</b></summary>
 <br>
 
-- **[MOVision_Builder](https://github.com)** `Batch` `CLI` — Automated CLI build pipeline for *Mental Omega Vision (Clean Edition)* packaging 230+ custom missions, solo co-op modes, Russian localization, soundtrack & DXVK/CnC-DDraw presets.
-- **[mo3-mod-manager](https://github.com)** `C#` `WPF` — Desktop mod manager & launcher using **NTFS hard links** for zero-duplication mod switching, isolated player profiles, and 1-click ZIP installation.
+- **`MOVision_Builder`** — Automated CLI build pipeline for *Mental Omega Vision (Clean Edition)* packaging 230+ custom missions, solo co-op modes, Russian localization, soundtrack & DXVK/CnC-DDraw presets. `[Batch · CLI]`
+- **`mo3-mod-manager`** — Desktop mod manager & launcher using **NTFS hard links** for zero-duplication mod switching, isolated player profiles, and 1-click ZIP installation. `[C# · WPF]`
 
 </details>
 
 ---
 
-### 📊 Telemetry & Stack
+### ⚙️ Core Tech Stack
 
-<div align="center">
-
-![C++](https://shields.io)
-![C](https://shields.io)
-![C#](https://shields.io)
-![Python](https://shields.io)
-![Tcl](https://shields.io)
-![Assembly](https://shields.io)
-![Windows](https://shields.io–11-0078D6?style=flat-square&logo=windows&logoColor=white)
-
-<br>
-
-<img src="https://vercel.app" alt="GitHub Stats" />
-<img src="https://vercel.app" alt="Top Languages" />
-
-</div>
+```text
+Systems & Hooks  │ C++17/20 • C11 • MASM (x86) • Win32 API • Syringe / YRpp / Ares / Phobos
+Tools & Desktop  │ C# (.NET / WPF) • Python (Pygame / Nuitka) • Tcl 8.6
+Pipelines & Media│ Windows Batch • FFmpeg • RAD Game Tools (Bink 1.0) • DXVK / CnC-DDraw
+```
